@@ -1,0 +1,20 @@
+2026-03-06 17:39:00,156 - INFO - Logging started
+2026-03-06 17:39:00,156 - INFO - CLI started
+2026-03-06 17:39:10,055 - INFO - Logging started
+2026-03-06 17:39:10,055 - INFO - CLI started
+2026-03-06 17:40:21,361 - INFO - Logging started
+2026-03-06 17:40:21,363 - INFO - CLI started
+2026-03-06 17:40:21,577 - INFO - Sending request to Binance: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-03-06 17:40:21,851 - INFO - Binance response: {'orderId': 12656346590, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJc89025d96a41fea4c82384', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772799020859}
+2026-03-06 17:40:27,813 - INFO - Logging started
+2026-03-06 17:40:27,815 - INFO - CLI started
+2026-03-06 17:40:28,096 - INFO - Sending request to Binance: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-03-06 17:40:28,819 - INFO - Binance response: {'orderId': 12656347947, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ66560bbebf3fc29932ad46', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772799027751}
+2026-03-06 17:43:43,917 - INFO - Logging started
+2026-03-06 17:43:43,917 - INFO - CLI started
+2026-03-06 17:43:44,125 - INFO - Sending request to Binance: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-03-06 17:43:44,731 - INFO - Binance response: {'orderId': 12656394211, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ11e1988296d73758bdc849', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772799223771}
+2026-03-06 17:43:50,681 - INFO - Logging started
+2026-03-06 17:43:50,681 - INFO - CLI started
+2026-03-06 17:43:50,881 - INFO - Sending request to Binance: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.002, 'price': 50000.0, 'timeInForce': 'GTC'}
+2026-03-06 17:43:51,487 - INFO - Binance response: {'orderId': 12656395773, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe33d579de36aa0857ac4a8', 'price': '50000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772799230527}
